@@ -2,7 +2,7 @@
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-Youtube Link for Vid Demo: https://youtube.com/shorts/SC9_zSrPETU?si=pi7BRDXFyOIy8ntS
+Youtube Link for Vid Demo: https://youtube.com/shorts/PU6JQMDTPXY?si=055UFNBhA9Y70eKssi=pi7BRDXFyOIy8ntS
 
 ## Get started
 
